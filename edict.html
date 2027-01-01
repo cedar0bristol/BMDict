@@ -1,19 +1,296 @@
-<html>
+<html lang="ja">
   <head>
     <title>Edict Word Lookup</title>
+    <META http-equiv="Content-Type" content="text/html; charset=UTF-8" />
     <script src="edict.js"></script>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="edict.css">
   </head>
   <body>
     <div id="wordSearch">
-      <input type="text" id="word"></input><button id="searchButton">Search</button>
+      <input type="text" id="word"></input><button id="searchButton">Search</button> <br />
+      Page Size: <input type="text" value="10" id="pageSizeInput"/> <button id="setPageSizeButton">set page size</button>
+    <div id="results"></div>
+    <div><button id="prev">&lt;</button>&nbsp;<span id="resultDesc1"></span><span id="resultDesc2">&nbsp;<button id="next">&gt;</button></span></div>
+    
     </div>
-    <div id="results">
-    </div>
-    <div id="about">
-      Based on EDRDG's Edict which is available <a href="https://www.edrdg.org/jmdict/edict_doc_depr.html">here</a>.
-      Copyright (C) 2017 <a href="http://www.edrdg.org/">The Electronic Dictionary Research and Development Group.</a>
+    <span id="resetSpan">reset</span>
+        <div id="radbox">
+        <div><b><font color="red" size="+1">1</font></b></div>
+        <div>｜<div>｜</div></div>
+        <div>丶<div>丶</div></div>
+        <div>ノ<div>ノ</div></div>
+        <div>乙<div>乙</div></div>
+        <div>亅<div>亅</div></div>
+        <div><b><font color="red" size="+1">2</font></b></div>
+        <div>二<div>二</div></div>
+        <div>亠<div>亠</div></div>
+        <div>人<div>人</div></div>
+        <div><img src="images/js01.png" alt="image"><div>化</div></div>
+        <div><img src="images/js02.png" alt="image"><div>个</div></div>
+        <div>儿<div>儿</div></div>
+        <div>入<div>入</div></div>
+        <div>ハ<div>ハ</div></div>
+        <div><img src="images/js07.png" alt="image"><div>并</div></div>
+        <div>冂<div>冂</div></div>
+        <div>冖<div>冖</div></div>
+        <div>冫<div>冫</div></div>
+        <div>几<div>几</div></div>
+        <div>凵<div>凵</div></div>
+        <div>刀<div>刀</div></div>
+        <div><img src="images/3331.png" alt="image"><div>刈</div></div>
+        <div>力<div>力</div></div>
+        <div>勹<div>勹</div></div>
+        <div>匕<div>匕</div></div>
+        <div>匚<div>匚</div></div>
+        <div>十<div>十</div></div>
+        <div>卜<div>卜</div></div>
+        <div>卩<div>卩</div></div>
+        <div>厂<div>厂</div></div>
+        <div>厶<div>厶</div></div>
+        <div>又<div>又</div></div>
+        <div>マ<div>マ</div></div>
+        <div>九<div>九</div></div>
+        <div>ユ<div>ユ</div></div>
+        <div>乃<div>乃</div></div>
+        <div><img src="images/js10.png" alt="image"><div>乞</div></div>
+        <div><b><font color="red" size="+1">3</font></b></div>
+        <div><img src="images/6134.png" alt="image"><div>込</div></div>
+        <div>口<div>口</div></div>
+        <div>囗<div>囗</div></div>
+        <div>土<div>土</div></div>
+        <div>士<div>士</div></div>
+        <div>夂<div>夂</div></div>
+        <div>夕<div>夕</div></div>
+        <div>大<div>大</div></div>
+        <div>女<div>女</div></div>
+        <div>子<div>子</div></div>
+        <div>宀<div>宀</div></div>
+        <div>寸<div>寸</div></div>
+        <div>小<div>小</div></div>
+        <div><img src="images/js04.png" alt="image"><div>尚</div></div>
+        <div>尢<div>尢</div></div>
+        <div>尸<div>尸</div></div>
+        <div>屮<div>屮</div></div>
+        <div>山<div>山</div></div>
+        <div>川<div>川</div></div>
+        <div>巛<div>巛</div></div>
+        <div>工<div>工</div></div>
+        <div>已<div>已</div></div>
+        <div>巾<div>巾</div></div>
+        <div>干<div>干</div></div>
+        <div>幺<div>幺</div></div>
+        <div>广<div>广</div></div>
+        <div>廴<div>廴</div></div>
+        <div>廾<div>廾</div></div>
+        <div>弋<div>弋</div></div>
+        <div>弓<div>弓</div></div>
+        <div>ヨ<div>ヨ</div></div>
+        <div>彑<div>彑</div></div>
+        <div>彡<div>彡</div></div>
+        <div>彳<div>彳</div></div>
+        <div><img src="images/3D38.png" alt="image"><div>忙</div></div>
+        <div><img src="images/3F37.png" alt="image"><div>扎</div></div>
+        <div><img src="images/4653.png" alt="image"><div>汁</div></div>
+        <div><img src="images/4A6D.png" alt="image"><div>犯</div></div>
+        <div><img src="images/js03.png" alt="image"><div>艾</div></div>
+        <div><img src="images/kozatoR.png" alt="image"><div>邦</div></div>
+        <div><img src="images/kozatoL.png" alt="image"><div>阡</div></div>
+        <div>也<div>也</div></div>
+        <div>亡<div>亡</div></div>
+        <div>及<div>及</div></div>
+        <div>久<div>久</div></div>
+        <div><b><font color="red" size="+1">4</font></b></div>
+        <div><img src="images/js05.png" alt="image"><div>老</div></div>
+        <div>心<div>心</div></div>
+        <div>戈<div>戈</div></div>
+        <div>戸<div>戸</div></div>
+        <div>手<div>手</div></div>
+        <div>支<div>支</div></div>
+        <div>攵<div>攵</div></div>
+        <div>文<div>文</div></div>
+        <div>斗<div>斗</div></div>
+        <div>斤<div>斤</div></div>
+        <div>方<div>方</div></div>
+        <div>无<div>无</div></div>
+        <div>日<div>日</div></div>
+        <div>曰<div>曰</div></div>
+        <div>月<div>月</div></div>
+        <div>木<div>木</div></div>
+        <div>欠<div>欠</div></div>
+        <div>止<div>止</div></div>
+        <div>歹<div>歹</div></div>
+        <div>殳<div>殳</div></div>
+        <div>比<div>比</div></div>
+        <div>毛<div>毛</div></div>
+        <div>氏<div>氏</div></div>
+        <div>气<div>气</div></div>
+        <div>水<div>水</div></div>
+        <div>火<div>火</div></div>
+        <div><img src="images/4944.png" alt="image"><div>杰</div></div>
+        <div>爪<div>爪</div></div>
+        <div>父<div>父</div></div>
+        <div>爻<div>爻</div></div>
+        <div>爿<div>爿</div></div>
+        <div>片<div>片</div></div>
+        <div>牛<div>牛</div></div>
+        <div>犬<div>犬</div></div>
+        <div><img src="images/504B.png" alt="image"><div>礼</div></div>
+        <div>王<div>王</div></div>
+        <div>元<div>元</div></div>
+        <div>井<div>井</div></div>
+        <div>勿<div>勿</div></div>
+        <div>尤<div>尤</div></div>
+        <div>五<div>五</div></div>
+        <div>屯<div>屯</div></div>
+        <div>巴<div>巴</div></div>
+        <div>毋<div>毋</div></div>
+        <div><b><font color="red" size="+1">5</font></b></div>
+        <div>玄<div>玄</div></div>
+        <div>瓦<div>瓦</div></div>
+        <div>甘<div>甘</div></div>
+        <div>生<div>生</div></div>
+        <div>用<div>用</div></div>
+        <div>田<div>田</div></div>
+        <div>疋<div>疋</div></div>
+        <div><img src="images/4D46.png" alt="image"><div>疔</div></div>
+        <div>癶<div>癶</div></div>
+        <div>白<div>白</div></div>
+        <div>皮<div>皮</div></div>
+        <div>皿<div>皿</div></div>
+        <div>目<div>目</div></div>
+        <div>矛<div>矛</div></div>
+        <div>矢<div>矢</div></div>
+        <div>石<div>石</div></div>
+        <div>示<div>示</div></div>
+        <div><img src="images/5072.png" alt="image"><div>禹</div></div>
+        <div>禾<div>禾</div></div>
+        <div>穴<div>穴</div></div>
+        <div>立<div>立</div></div>
+        <div><img src="images/5C33.png" alt="image"><div>初</div></div>
+        <div>世<div>世</div></div>
+        <div>巨<div>巨</div></div>
+        <div>冊<div>冊</div></div>
+        <div>母<div>母</div></div>
+        <div><img src="images/5474.png" alt="image"><div>買</div></div>
+        <div>牙<div>牙</div></div>
+        <div><b><font color="red" size="+1">6</font></b></div>
+        <div>瓜<div>瓜</div></div>
+        <div>竹<div>竹</div></div>
+        <div>米<div>米</div></div>
+        <div>糸<div>糸</div></div>
+        <div>缶<div>缶</div></div>
+        <div>羊<div>羊</div></div>
+        <div>羽<div>羽</div></div>
+        <div>而<div>而</div></div>
+        <div>耒<div>耒</div></div>
+        <div>耳<div>耳</div></div>
+        <div>聿<div>聿</div></div>
+        <div>肉<div>肉</div></div>
+        <div>自<div>自</div></div>
+        <div>至<div>至</div></div>
+        <div>臼<div>臼</div></div>
+        <div>舌<div>舌</div></div>
+        <div>舟<div>舟</div></div>
+        <div>艮<div>艮</div></div>
+        <div>色<div>色</div></div>
+        <div>虍<div>虍</div></div>
 
+        <div>虫<div>虫</div></div>
+        <div>血<div>血</div></div>
+        <div>行<div>行</div></div>
+        <div>衣<div>衣</div></div>
+        <div>西<div>西</div></div>
+        <div><b><font color="red" size="+1">7</font></b></div>
+        <div>臣<div>臣</div></div>
+        <div>見<div>見</div></div>
+        <div>角<div>角</div></div>
+        <div>言<div>言</div></div>
+        <div>谷<div>谷</div></div>
+        <div>豆<div>豆</div></div>
+        <div>豕<div>豕</div></div>
+        <div>豸<div>豸</div></div>
+        <div>貝<div>貝</div></div>
+        <div>赤<div>赤</div></div>
+        <div>走<div>走</div></div>
+        <div>足<div>足</div></div>
+        <div>身<div>身</div></div>
+        <div>車<div>車</div></div>
+        <div>辛<div>辛</div></div>
+        <div>辰<div>辰</div></div>
+        <div>酉<div>酉</div></div>
+        <div>釆<div>釆</div></div>
+        <div>里<div>里</div></div>
+        <div>舛<div>舛</div></div>
+        <div>麦<div>麦</div></div>
+        <div><b><font color="red" size="+1">8</font></b></div>
+        <div>金<div>金</div></div>
+        <div>長<div>長</div></div>
+
+        <div>門<div>門</div></div>
+        <div>隶<div>隶</div></div>
+        <div>隹<div>隹</div></div>
+        <div>雨<div>雨</div></div>
+        <div>青<div>青</div></div>
+        <div>非<div>非</div></div>
+        <div>奄<div>奄</div></div>
+        <div>岡<div>岡</div></div>
+        <div>免<div>免</div></div>
+        <div>斉<div>斉</div></div>
+        <div><b><font color="red" size="+1">9</font></b></div>
+        <div>面<div>面</div></div>
+        <div>革<div>革</div></div>
+        <div>韭<div>韭</div></div>
+        <div>音<div>音</div></div>
+        <div>頁<div>頁</div></div>
+        <div>風<div>風</div></div>
+        <div>飛<div>飛</div></div>
+        <div>食<div>食</div></div>
+        <div>首<div>首</div></div>
+        <div>香<div>香</div></div>
+        <div>品<div>品</div></div>
+        <div><b><font color="red" size="+1">10</font></b></div>
+        <div>馬<div>馬</div></div>
+        <div>骨<div>骨</div></div>
+        <div>高<div>高</div></div>
+        <div>髟<div>髟</div></div>
+        <div>鬥<div>鬥</div></div>
+        <div>鬯<div>鬯</div></div>
+        <div>鬲<div>鬲</div></div>
+
+        <div>鬼<div>鬼</div></div>
+        <div>竜<div>竜</div></div>
+        <div>韋<div>韋</div></div>
+        <div><b><font color="red" size="+1">11</font></b></div>
+        <div>魚<div>魚</div></div>
+        <div>鳥<div>鳥</div></div>
+        <div>鹵<div>鹵</div></div>
+        <div>鹿<div>鹿</div></div>
+        <div>麻<div>麻</div></div>
+        <div>亀<div>亀</div></div>
+        <div><img src="images/3557.png" alt="image"><div>滴</div></div>
+        <div>黄<div>黄</div></div>
+        <div>黒<div>黒</div></div>
+        <div><b><font color="red" size="+1">12</font></b></div>
+        <div>黍<div>黍</div></div>
+        <div>黹<div>黹</div></div>
+        <div>無<div>無</div></div>
+        <div>歯<div>歯</div></div>
+        <div><b><font color="red" size="+1">13</font></b></div>
+        <div>黽<div>黽</div></div>
+        <div>鼎<div>鼎</div></div>
+        <div>鼓<div>鼓</div></div>
+        <div>鼠<div>鼠</div></div>
+        <div><b><font color="red" size="+1">14</font></b></div>
+        <div>鼻<div>鼻</div></div>
+        <div>齊<div>齊</div></div>
+        <div><b><font color="red" size="+1">17</font></b></div>
+        <div>龠<div>龠</div></div>
+    </div> 
+    <div id="selectedRadical"></div>
+    <div id="mradresult"></div>
+    <div id="about">
+      <p>Based on EDRDG's Edict which is available <a href="https://www.edrdg.org/jmdict/edict_doc_depr.html">here</a>.</p>
+      <p>See EDRG's license info here <a href="https://www.edrdg.org/edrdg/licence.html">The Electronic Dictionary Research and Development Group.</a></p>
     </div> 
     <div id="moreAbout">
       For more detail, go <a href="about.html" target="__blank">here.</a>

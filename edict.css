@@ -1,0 +1,50 @@
+
+body {
+    background-color: #000000;
+    color: #FFFFFF;
+}
+span.y {
+    background-color: yellow;
+    color: #000000;
+}
+#radbox {
+    resize: both;
+    overflow: auto;
+    width: min(100%, 600px)
+}
+#radbox img {
+    filter: invert(100%)
+}
+#radbox > div { 
+    margin: 2px;
+    display: inline;
+    height: 24px;
+    width: 24px;
+}
+#radbox > div > div {
+    display: none;
+}
+#selectedRadical > div { 
+    margin: 2px;
+    display: inline;
+    height: 24px;
+    width: 24px;
+}
+#selectedRadical > div > div {
+    display: none;
+}
+
+#mradresult {
+    font-size: 39px;
+}
+ 
+#mradresult > span {
+    border: 1px solid red;
+    margin: 2px;
+    border-radius: 4px;
+}
+
+#resetSpan {
+    text-decoration: underline;
+    color: blue;
+}
