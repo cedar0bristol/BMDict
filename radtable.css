@@ -1,0 +1,35 @@
+body {
+    font-family: 'Noto Serif JP', serif;
+}
+#radbox {
+    resize: both;
+    overflow: auto;
+}
+
+#radbox > div { 
+    margin: 2px;
+    display: inline;
+    height: 24px;
+    width: 24px;
+}
+#radbox img {
+    filter: "invert(100%)"
+}
+#selected > div { 
+    margin: 2px;
+    display: inline;
+    height: 24px;
+    width: 24px;
+}
+
+#radbox > div > div {
+    display: none;
+}
+
+#selected > div > div {
+    display: none;
+}
+
+#mradresult {
+    font-size: 39px;
+}

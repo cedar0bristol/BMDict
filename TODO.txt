@@ -1,0 +1,9 @@
+TO DO 
+
+1. Create an exe to extract each language from JMDict to a UTF-8 text file
+2. JS function to load the dictionaries
+3. create the flashcard app 
+4. JS function to import scanned pages 
+5. JS function to load a flashcard file 
+6. JS function to export the file to anki format
+7. JS function to import an anki file  
